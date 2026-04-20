@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NYC Cricket Club</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #0b1d3a;
+    color: white;
+}
+
+/* Header */
+header {
+    background: linear-gradient(90deg, #ffcc00, #ff6600);
+    padding: 15px;
+    text-align: center;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: center;
+    background: #001f4d;
+}
+
+nav a {
+    padding: 14px 20px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #ffcc00;
+    color: black;
+}
+
+/* Hero Section */
+.hero {
+    height: 80vh;
+    background: url('https://images.unsplash.com/photo-1540747913346-19e32dc3e97e') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 50px;
+    background: rgba(0,0,0,0.6);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Section */
+.section {
+    padding: 50px;
+    text-align: center;
+}
+
+/* Players */
+.players {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.player {
+    background: #112d5c;
+    padding: 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.player:hover {
+    transform: scale(1.05);
+    background: #ffcc00;
+    color: black;
+}
+
+/* Matches */
+.match {
+    background: #112d5c;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+/* Contact */
+input {
+    padding: 10px;
+    width: 250px;
+    margin: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    padding: 10px 20px;
+    background: #ffcc00;
+    border: none;
+    cursor: pointer;
+}
+
+/* Footer */
+.footer {
+    background: black;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+🏏 NYC Cricket Club  
+Samastipur Rising Stars 🔥
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#team">Team</a>
+<a href="#matches">Matches</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+<h1>Welcome to NYC Cricket Club 💪</h1>
+</div>
+
+<section class="section" id="team">
+<h2>Our Young Squad 👑</h2>
+
+<div class="players">
+<div class="player">
+<h3>Ashutosh Kumar</h3>
+<p>Captain - Batsman</p>
+</div>
+
+<div class="player">
+<h3>Rohit Raj</h3>
+<p>All Rounder</p>
+</div>
+
+<div class="player">
+<h3>Aditya Singh</h3>
+<p>Bowler</p>
+</div>
+
+<div class="player">
+<h3>Sonu Kumar</h3>
+<p>Wicket Keeper</p>
+</div>
+</div>
+
+</section>
+
+<section class="section" id="matches">
+<h2>Upcoming Matches 🏆</h2>
+
+<div class="match">NYC vs Patna Warriors – 25 April</div>
+<div class="match">NYC vs Darbhanga Kings – 30 April</div>
+
+</section>
+
+<section class="section" id="contact">
+<h2>Contact Us 📞</h2>
+
+<input type="text" placeholder="Your Name"><br>
+<input type="email" placeholder="Your Email"><br>
+<button onclick="alert('Message Sent Successfully!')">Send</button>
+
+</section>
+
+<div class="footer">
+© 2026 NYC Cricket Club | Samastipur, Bihar ❤️
+</div>
+
+</body>
+</html>
